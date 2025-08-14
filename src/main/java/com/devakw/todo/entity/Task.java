@@ -26,8 +26,10 @@ public class Task {
     private String description;
 
     @Enumerated(EnumType.STRING)
-    private TaskPriority priority;
+    private TaskPriority priority= TaskPriority.LOW;
+
     private LocalDateTime dueDate;
+
     private boolean completed;
 
 }

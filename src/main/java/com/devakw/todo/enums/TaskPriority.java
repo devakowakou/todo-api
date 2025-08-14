@@ -1,6 +1,5 @@
 package com.devakw.todo.enums;
 
-
 import lombok.Getter;
 
 @Getter
@@ -9,14 +8,14 @@ public enum TaskPriority {
     MEDIUM("Medium"),
     HIGH("High");
 
-    private final String displayName;
+    private final String value;
 
-    TaskPriority(String displayName) {
-        this.displayName = displayName;
+    TaskPriority(String value) {
+        this.value = value;
     }
 
     @Override
     public String toString() {
-        return displayName;
+        return value;
     }
 }
